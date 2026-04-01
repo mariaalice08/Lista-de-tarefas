@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+*{
+    margin:0;
+    padding: 0;
+}
+
+.app{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    min-height: 100vw;
+    background-color: #c4d6b0;
+}
+.todo-list{
+    background-color: #58355e;
+    font-family: "Amatic SC", sans-serif;
+    padding: 1rem;
+    min-width: 400px;
+    min-height: 300px;
+}
+.title{
+    color: #c4d6b0;
+    text-align: center;
+    /* font-family: "Space Mono", monospace; */
+    font-size: 1.5rem;
+    border-bottom: 1px solid #c4d6b0;
+}
+.form{
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+.form-input,
+.form-button{
+    padding: 0.75rem;
+    font-size: 0.75rem;    
+}
+.form-input{
+    outline: none;
+    background-color: #c4d6b0;
+    border-color: rgba (225, 255, 255, 0.1);
+}
+.form-button{
+    border: 1px;
+    background:#c4d6b0;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-left: 0.25rem;
+}
+.form-button:hover{
+    color: #c4d6b0;
+    background: rgba (246, 241, 209, 0.1);
+}
+.list{
+    list-style: none;
+    width: 100%;
+}
+.task{
+    background-color: #6f3a78;
+    color: #c4d6b0;
+    padding: 1rem 3rem;
+    margin-top: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+}
+.check-button, .delete-button{
+    background-color: #c4d6b0;
+    border: none;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+    outline: none;
+    border-radius: 2px;
+    cursor: pointer;
+    padding: 0.3rem;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-left: 0.25rem;
+}
+.check-button:hover{
+    color: #c4d6b0;
+    background: rgba (246, 241, 209, 0.1);
+}
+.concluida .content{
+    text-decoration: line-through;
+}
